@@ -4,8 +4,10 @@ Add gem to gemfile:
 
 Add this to the Products controller of choice:
 
-```cache_sweeper :product_observer, only: [:create, :update, :show]```
-```caches_action :index , cache_path: :products_path```
+```
+cache_sweeper :product_observer, only: [:create, :update, :show]
+caches_action :index , cache_path: :products_path
+```
 
 Add observer:
 
